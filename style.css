@@ -1,0 +1,93 @@
+ 
+    :root {
+      --primary: #6366f1;
+      --secondary: #8b5cf6;
+      --success: #10b981;
+      --danger: #ef4444;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, var(--bg), #1e293b);
+      color: var(--text);
+      min-height: 100vh;
+      padding-top: 80px;
+    }
+   .navbar {
+      background: rgba(15, 23, 42, 0.8);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+   .navbar-brand {
+      font-weight: 800;
+      font-size: 1.5rem;
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+   .glass-card {
+      background: rgba(30, 41, 59, 0.7);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    }
+
+   .stat-box {
+      text-align: center;
+      padding: 20px;
+    }
+   .stat-box h2 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+   .stat-box p { color: #94a3b8; margin: 0; }
+
+    #typingText {
+      font-size: 1.5rem;
+      line-height: 2.2;
+      background: rgba(15, 23, 42, 0.5);
+      padding: 25px;
+      border-radius: 15px;
+      user-select: none;
+    }
+   .correct { color: var(--success); }
+   .incorrect { color: var(--danger); text-decoration: underline; }
+   .current { background: var(--primary); color: white; border-radius: 3px; padding: 2px; }
+
+    #typingInput {
+      background: rgba(15, 23, 42, 0.8);
+      border: 2px solid rgba(255,255,255,0.1);
+      color: var(--text);
+      font-size: 1.2rem;
+      padding: 15px;
+      border-radius: 12px;
+    }
+    #typingInput:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+    }
+
+   .btn-primary {
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+      border: none;
+      border-radius: 12px;
+      font-weight: 600;
+      padding: 12px 30px;
+    }
+   .btn-primary:hover { transform: scale(1.05); }
+
+   .timer {
+      font-size: 3rem;
+      font-weight: 800;
+      text-align: center;
+      color: var(--primary);
+    }
+  

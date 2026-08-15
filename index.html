@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Speed Test - Improve Your WPM</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<nav class="navbar fixed-top">
+  <div class="container">
+    <span class="navbar-brand">⌨️ TypingMaster</span>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="text-center mb-4">
+    <h1 class="fw-bold">Test Your Typing Speed</h1>
+    <p class="text-muted">Type the text below as fast and accurately as possible</p>
+  </div>
+
+  <!-- STATS -->
+  <div class="row g-4 mb-4">
+    <div class="col-md-3 col-6">
+      <div class="glass-card stat-box">
+        <h2 id="wpm">0</h2>
+        <p>WPM</p>
+      </div>
+    </div>
+    <div class="col-md-3 col-6">
+      <div class="glass-card stat-box">
+        <h2 id="accuracy">100%</h2>
+        <p>Accuracy</p>
+      </div>
+    </div>
+    <div class="col-md-3 col-6">
+      <div class="glass-card stat-box">
+        <h2 id="timer">60</h2>
+        <p>Seconds</p>
+      </div>
+    </div>
+    <div class="col-md-3 col-6">
+      <div class="glass-card stat-box">
+        <h2 id="bestWpm">0</h2>
+        <p>Best WPM</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TYPING AREA -->
+  <div class="glass-card">
+    <div class="d-flex justify-content-between mb-3">
+      <select id="difficulty" class="form-select w-auto">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+      <button onclick="restartTest()" class="btn btn-primary">Restart</button>
+    </div>
+
+    <div id="typingText"></div>
+    <textarea id="typingInput" class="form-control mt-4" rows="4" placeholder="Start typing here..." oninput="checkTyping()"></textarea>
+  </div>
+
+  <!-- RESULT MODAL -->
+  <div class="modal fade" id="resultModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass-card">
+        <div class="modal-header border-0">
+          <h3 class="modal-title">Test Complete! 🎉</h3>
+        </div>
+        <div class="modal-body text-center">
+          <h4>Your Results</h4>
+          <h2 class="display-4" id="finalWpm">0 WPM</h2>
+          <p id="finalAccuracy">Accuracy: 100%</p>
+          <p id="finalWords">Words Typed: 0</p>
+        </div>
+        <div class="modal-footer border-0">
+          <button onclick="restartTest()" class="btn btn-primary w-100">Try Again</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
